@@ -9,6 +9,12 @@ Oppføringene viser vellykkede bygg fra `master`. Endringer i én eller flere PR
 
 <!-- BUILD_ENTRIES -->
 
+## 3.3.123 – 2026-12-03
+
+- Ingen kundeorienterte endringsnotater er registrert for dette bygget.
+
+Commit: `b78ba7ad68acf43bf363cfeaa5451a0b19ea98e9`.
+
 ## 3.3.122 – 2026-11-26
 
 - Ingen kundeorienterte endringsnotater er registrert for dette bygget.
