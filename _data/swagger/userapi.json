@@ -1598,11 +1598,11 @@
     },
     "description": "ACOS WebSak UserAPI REST reference.",
     "title": "User API",
-    "version": "3.3.116",
+    "version": "3.3.125",
     "x-acos-publication": {
-      "commitSha": "142e57e68a32b7c47e8853a8843a559bb20d8efe",
-      "generatedAt": "2026-11-12T00:31:41Z",
-      "userApiVersion": "3.3.116"
+      "commitSha": "3dae2e64e88f6863d1bf2bb9e9306223a0f48924",
+      "generatedAt": "2026-12-17T00:21:00Z",
+      "userApiVersion": "3.3.125"
     }
   },
   "openapi": "3.0.4",
