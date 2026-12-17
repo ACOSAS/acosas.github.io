@@ -805,11 +805,11 @@
     },
     "description": "BETA: ACOS WebSak UserAPI SCIM 2.0 provisioning reference. Not ready for full production.",
     "title": "User API SCIM",
-    "version": "3.3.124",
+    "version": "3.3.125",
     "x-acos-publication": {
-      "commitSha": "4ea2cadc6dcf94caff3b1f12385a5a53d57762b6",
-      "generatedAt": "2026-12-10T00:21:39Z",
-      "userApiVersion": "3.3.124"
+      "commitSha": "3dae2e64e88f6863d1bf2bb9e9306223a0f48924",
+      "generatedAt": "2026-12-17T00:21:00Z",
+      "userApiVersion": "3.3.125"
     },
     "x-acos-status": "beta"
   },
